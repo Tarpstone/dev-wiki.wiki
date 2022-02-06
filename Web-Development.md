@@ -2,7 +2,7 @@
 - [Page Speed](https://pagespeed.web.dev/)
 - [Web Accessibility Evaluation Tool](https://wave.webaim.org/)
 - [Top 10 security issues for websites](https://owasp.org/Top10/)
-
+- [Security Headers](https://securityheaders.com/)
 
 ### Angular
 - https://www.thisdot.co/blog/mapping-returned-http-data-with-rxjs
