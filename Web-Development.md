@@ -11,3 +11,4 @@
 
 ### Resources
 - https://javascript.plainenglish.io/17-killer-websites-for-web-developers-13e1e30345b8
+- https://css-tricks.com/collecting-email-signups-with-the-notion-api/
