@@ -5,10 +5,13 @@
 - [Security Headers](https://securityheaders.com/)
 - hoppscotch.io
 
+### Design
+- https://www.raymondcamden.com/2021/06/30/using-pipedream-to-proxy-other-apis
+- https://css-tricks.com/collecting-email-signups-with-the-notion-api/
+
 ### Angular
 - https://www.thisdot.co/blog/mapping-returned-http-data-with-rxjs
 - https://github.com/PatrickJS/awesome-angular
 
 ### Resources
 - https://javascript.plainenglish.io/17-killer-websites-for-web-developers-13e1e30345b8
-- https://css-tricks.com/collecting-email-signups-with-the-notion-api/
