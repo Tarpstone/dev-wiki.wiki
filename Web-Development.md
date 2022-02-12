@@ -12,6 +12,7 @@
 ### Angular
 - https://www.thisdot.co/blog/mapping-returned-http-data-with-rxjs
 - https://github.com/PatrickJS/awesome-angular
+- https://www.indellient.com/blog/how-to-dockerize-an-angular-application-with-nginx/
 
 ### Resources
 - https://javascript.plainenglish.io/17-killer-websites-for-web-developers-13e1e30345b8
