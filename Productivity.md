@@ -15,6 +15,8 @@ For most of these categories I'm only using #1 - the rest are alternatives to co
 1. ClickUp (like the overall view for keeping an eye on all personal projects)
 2. Monday (similar to ClickUp)
 3. Asana (same)
+4. Friday (more of a company info repo)
 
 ### Email
 1. Spark
+2. 
