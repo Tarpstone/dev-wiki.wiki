@@ -17,6 +17,12 @@ For most of these categories I'm only using #1 - the rest are alternatives to co
 3. Asana (same)
 4. Friday (more of a company comms/info repo)
 
+### Calendar
+1. Fantastical
+
+### Contacts
+1. Cardhop
+2. Dex (more integrations, pricier)
+
 ### Email
 1. Spark
-2. 
