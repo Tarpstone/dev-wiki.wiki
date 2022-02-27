@@ -12,6 +12,7 @@
 ### Angular
 - https://www.thisdot.co/blog/mapping-returned-http-data-with-rxjs
 - https://github.com/PatrickJS/awesome-angular
+- https://www.madewithangular.com/
 - https://www.indellient.com/blog/how-to-dockerize-an-angular-application-with-nginx/
 - https://stackoverflow.com/questions/38645190/what-is-the-difference-between-an-array-and-an-observable-array
 - [RxJS](https://rxjs.dev/)
