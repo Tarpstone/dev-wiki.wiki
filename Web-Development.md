@@ -1,3 +1,8 @@
+### JavaScript
+- https://javascript.info/promise-chaining
+- https://zellwk.com/blog/async-await-in-loops/
+- https://stackoverflow.com/questions/48673906/collect-elements-by-class-name-and-then-click-each-one-puppeteer
+
 ### Tools
 - [Page Speed](https://pagespeed.web.dev/)
 - [Web Accessibility Evaluation Tool](https://wave.webaim.org/)
@@ -5,9 +10,13 @@
 - [Security Headers](https://securityheaders.com/)
 - hoppscotch.io
 
-### Design
+### Architecture
 - https://www.raymondcamden.com/2021/06/30/using-pipedream-to-proxy-other-apis
 - https://css-tricks.com/collecting-email-signups-with-the-notion-api/
+
+### Design
+- https://www.invisionapp.com/studio
+- https://www.figma.com/
 
 ### Angular
 - https://www.thisdot.co/blog/mapping-returned-http-data-with-rxjs
