@@ -29,6 +29,7 @@
 - [Nebular components](https://akveo.github.io/nebular/)
 - [ngx-bootstrap](https://valor-software.com/ngx-bootstrap)
 - [ng-zorro](https://ng.ant.design/)
+- https://javascript.plainenglish.io/why-you-should-not-put-any-logic-in-the-rxjs-subscribe-callback-in-angular-df1ba4a12f13
 
 ### Resources
 - https://javascript.plainenglish.io/17-killer-websites-for-web-developers-13e1e30345b8
