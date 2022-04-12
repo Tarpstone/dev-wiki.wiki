@@ -1,3 +1,7 @@
+### Databases
+- https://www.arangodb.com/
+- https://www.edgedb.com/
+
 ### Pipelines
 https://www.prefect.io/
 
