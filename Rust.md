@@ -1,0 +1,1 @@
+- https://gankra.github.io/blah/fix-rust-pointers/
