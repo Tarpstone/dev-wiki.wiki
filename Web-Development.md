@@ -8,7 +8,8 @@
 - [Web Accessibility Evaluation Tool](https://wave.webaim.org/)
 - [Top 10 security issues for websites](https://owasp.org/Top10/)
 - [Security Headers](https://securityheaders.com/)
-- hoppscotch.io
+- https://www.whoismyisp.org/
+- https://www.nslookup.io/
 
 ### Architecture
 - https://www.raymondcamden.com/2021/06/30/using-pipedream-to-proxy-other-apis
