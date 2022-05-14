@@ -1,2 +1,5 @@
 - https://gankra.github.io/blah/fix-rust-pointers/
 - https://tokio.rs/
+- https://crates.io/crates/diesel
+- https://github.com/actix/actix-web
+- https://rocket.rs/
