@@ -1,6 +1,7 @@
 ### Databases
 - https://www.arangodb.com/
 - https://www.edgedb.com/
+- https://litestream.io/getting-started/
 
 ### Pipelines
 https://www.prefect.io/
