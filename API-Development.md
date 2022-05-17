@@ -5,6 +5,7 @@
 
 ### GraphQL
 - https://levelup.gitconnected.com/the-good-and-bad-of-1-year-of-graphql-2167ccd5f6a0
+- https://thenewstack.io/a-new-architecture-for-apis/
 
 ### Testing
 - hoppscotch.io

@@ -3,6 +3,9 @@
 - https://zellwk.com/blog/async-await-in-loops/
 - https://stackoverflow.com/questions/48673906/collect-elements-by-class-name-and-then-click-each-one-puppeteer
 
+### TypeScript
+- https://blog.logrocket.com/how-to-pass-typescript-function-parameter/
+
 ### Tools
 - [Page Speed](https://pagespeed.web.dev/)
 - [Web Accessibility Evaluation Tool](https://wave.webaim.org/)
@@ -32,9 +35,10 @@
 - [ng-zorro](https://ng.ant.design/)
 - https://javascript.plainenglish.io/why-you-should-not-put-any-logic-in-the-rxjs-subscribe-callback-in-angular-df1ba4a12f13
 - https://www.freecodecamp.org/news/how-to-perform-crud-operations-using-angular-13
+- https://betterprogramming.pub/data-manipulation-using-rxjs-declarative-pattern-in-angular-f6ea635886eb
 
 ### React
-https://blog.logrocket.com/react-pagination-scratch-hooks/
+- https://blog.logrocket.com/react-pagination-scratch-hooks/
 
 ### Resources
 - https://javascript.plainenglish.io/17-killer-websites-for-web-developers-13e1e30345b8
