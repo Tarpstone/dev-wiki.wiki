@@ -40,6 +40,13 @@
 ### React
 - https://blog.logrocket.com/react-pagination-scratch-hooks/
 
+### Other Frameworks
+- https://alpinejs.dev/
+- https://htmx.org/
+
+### Scraping
+- https://www.selenium.dev/selenium/docs/api/py/api.html
+
 ### Resources
 - https://javascript.plainenglish.io/17-killer-websites-for-web-developers-13e1e30345b8
 - https://crontab.guru/

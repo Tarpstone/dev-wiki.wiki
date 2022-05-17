@@ -8,3 +8,6 @@
 
 ### Packages
 - https://roman-right.github.io/beanie/getting-started/
+
+### Typing
+- https://mypy.readthedocs.io/en/stable/existing_code.html
