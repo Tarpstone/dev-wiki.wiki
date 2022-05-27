@@ -13,3 +13,6 @@
 
 ### PostgreSQL
 - https://www.timescale.com/blog/how-and-why-to-become-a-postgresql-contributor/
+
+### GraphQL
+- https://www.apollographql.com/docs/

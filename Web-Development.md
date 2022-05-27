@@ -1,3 +1,6 @@
+### Essentials
+- https://github.com/nvm-sh/nvm
+
 ### JavaScript
 - https://javascript.info/promise-chaining
 - https://zellwk.com/blog/async-await-in-loops/
@@ -39,6 +42,9 @@
 
 ### React
 - https://blog.logrocket.com/react-pagination-scratch-hooks/
+
+### Charts
+- https://developers.google.com/chart
 
 ### Other Frameworks
 - https://alpinejs.dev/

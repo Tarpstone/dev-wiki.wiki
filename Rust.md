@@ -3,3 +3,4 @@
 - https://crates.io/crates/diesel
 - https://github.com/actix/actix-web
 - https://rocket.rs/
+- https://romain-kelifa.medium.com/after-one-year-of-rust-7cef608fef68
