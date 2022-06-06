@@ -1,8 +1,19 @@
 ### Engines
 - https://bevyengine.org/
+- [Making Games in Rust](https://dev.to/sbelzile/series/16367)
 - https://github.com/amzeratul/halley
 - https://medium.com/pragmatic-programmers/whats-new-in-rust-game-development-28f1d4a46ddd
 - https://playcanvas.com/features
+- https://www.monogame.net/
 
 ### Multiplayer
 - https://agones.dev/site/
+
+### Art
+- https://medium.com/pixel-grimoire/how-to-start-making-pixel-art-2d1e31a5ceab
+- 
+
+### Tools
+- [Tiled Map Editor](https://www.mapeditor.org/)
+- [Bit fonts](https://www.dafont.com/bitmap.php)
+- 

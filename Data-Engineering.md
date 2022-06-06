@@ -3,6 +3,7 @@
 - https://www.edgedb.com/
 - https://litestream.io/getting-started/
 - https://fly.io/blog/all-in-on-sqlite-litestream/
+- https://fauna.com/
 
 ### Pipelines
 - https://www.prefect.io/

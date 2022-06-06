@@ -9,3 +9,7 @@
 
 ### Testing
 - hoppscotch.io
+
+### Free APIs
+- https://medium.com/codex/5-awesome-api-for-your-projects-cc61c795ac39
+- 
