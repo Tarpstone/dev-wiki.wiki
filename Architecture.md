@@ -1,5 +1,8 @@
 ### Design Patterns
 - https://sourcemaking.com/design_patterns
+- https://medium.com/frontend-canteen/publish-subscribe-pattern-in-javascript-17bf1e94e83d
+- https://3factor.app/
+- https://azeynalli1990.medium.com/software-architecture-patterns-for-front-end-development-9e43e43cdfb3
 
 ### Microservices
 - https://betterprogramming.pub/building-microservices-with-nameko-c2ddd203130b
