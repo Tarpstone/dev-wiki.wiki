@@ -4,6 +4,7 @@
 - https://litestream.io/getting-started/
 - https://fly.io/blog/all-in-on-sqlite-litestream/
 - https://fauna.com/
+- https://www.prisma.io/
 
 ### Pipelines
 - https://www.prefect.io/
@@ -17,3 +18,4 @@
 
 ### GraphQL
 - https://www.apollographql.com/docs/
+- https://nexusjs.org/

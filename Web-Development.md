@@ -49,6 +49,9 @@
 ### Other Frameworks
 - https://alpinejs.dev/
 - https://htmx.org/
+- https://turbo.hotwired.dev/
+- https://remix.run/
+- https://remix.run/blog/remix-stacks
 
 ### Scraping
 - https://www.selenium.dev/selenium/docs/api/py/api.html
