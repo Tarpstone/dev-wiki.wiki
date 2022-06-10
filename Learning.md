@@ -4,3 +4,6 @@
 
 # Communities
 - https://opensourcedesign.net/
+
+# Apps
+- https://ali.medium.com/22-amazing-math-tools-that-everyone-should-know-but-only-very-few-know-8c04c87aa2ef
