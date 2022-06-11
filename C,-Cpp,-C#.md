@@ -4,3 +4,10 @@
 
 ### C#
 - https://www.toptal.com/c-sharp/c-sharp-vs-c-plus-plus
+
+### Debugging
+- https://lemariva.com/blog/2020/10/vscode-c-development-and-debugging-containers
+- https://devblogs.microsoft.com/cppblog/using-vs-code-for-c-development-with-containers/
+
+### Machine Language
+- https://godbolt.org/
