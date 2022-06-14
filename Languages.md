@@ -1,3 +1,8 @@
+
+## Golang
+- https://mildtechnologist.medium.com/in-the-go-language-mutexes-are-dead-386ceb194085
+
+## Rust
 - https://gankra.github.io/blah/fix-rust-pointers/
 - https://tokio.rs/
 - https://crates.io/crates/diesel
