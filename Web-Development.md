@@ -39,6 +39,7 @@
 - https://javascript.plainenglish.io/why-you-should-not-put-any-logic-in-the-rxjs-subscribe-callback-in-angular-df1ba4a12f13
 - https://www.freecodecamp.org/news/how-to-perform-crud-operations-using-angular-13
 - https://betterprogramming.pub/data-manipulation-using-rxjs-declarative-pattern-in-angular-f6ea635886eb
+- https://blog.angular.io/angular-v14-is-now-available-391a6db736af
 
 ### React
 - https://blog.logrocket.com/react-pagination-scratch-hooks/
