@@ -9,6 +9,7 @@
 ### Debugging
 - https://lemariva.com/blog/2020/10/vscode-c-development-and-debugging-containers
 - https://devblogs.microsoft.com/cppblog/using-vs-code-for-c-development-with-containers/
+- https://hackaday.com/2022/06/14/linux-fu-up-your-gdb-game/
 
 ### Machine Language
 - https://godbolt.org/

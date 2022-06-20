@@ -5,6 +5,7 @@
 - https://javascript.info/promise-chaining
 - https://zellwk.com/blog/async-await-in-loops/
 - https://stackoverflow.com/questions/48673906/collect-elements-by-class-name-and-then-click-each-one-puppeteer
+- https://blog.openreplay.com/understanding-the-template-element-in-html
 
 ### TypeScript
 - https://blog.logrocket.com/how-to-pass-typescript-function-parameter/
@@ -53,6 +54,7 @@
 - https://turbo.hotwired.dev/
 - https://remix.run/
 - https://remix.run/blog/remix-stacks
+- https://www.solidjs.com/
 
 ### Scraping
 - https://www.selenium.dev/selenium/docs/api/py/api.html
