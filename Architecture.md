@@ -9,3 +9,6 @@
 - https://betterprogramming.pub/building-microservices-with-nameko-c2ddd203130b
 - https://threedots.tech/post/serverless-cloud-run-firebase-modern-go-application/
 - https://thenewstack.io/4-best-practices-for-microservices-authorization/
+
+### Agile
+- https://www.infoworld.com/article/3663508/software-engineering-estimates-are-garbage.html
