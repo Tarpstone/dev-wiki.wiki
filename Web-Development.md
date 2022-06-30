@@ -1,11 +1,15 @@
 ### Essentials
 - https://github.com/nvm-sh/nvm
 
+### CSS
+- https://medium.com/@maz.islam1/some-useful-css-tips-tricks-i-learnt-while-creating-large-web-projects-85b2ee481021
+
 ### JavaScript
 - https://javascript.info/promise-chaining
 - https://zellwk.com/blog/async-await-in-loops/
 - https://stackoverflow.com/questions/48673906/collect-elements-by-class-name-and-then-click-each-one-puppeteer
 - https://blog.openreplay.com/understanding-the-template-element-in-html
+- https://betterprogramming.pub/lerna-is-officially-dead-long-live-monorepos-9853c80a7b0e
 
 ### TypeScript
 - https://blog.logrocket.com/how-to-pass-typescript-function-parameter/
@@ -26,6 +30,7 @@
 - https://www.invisionapp.com/studio
 - https://www.figma.com/
 - https://github.blog/2022-06-14-accelerating-github-theme-creation-with-color-tooling/
+- https://primer.style/prism/
 
 ### Angular
 - https://www.thisdot.co/blog/mapping-returned-http-data-with-rxjs
@@ -42,6 +47,8 @@
 - https://www.freecodecamp.org/news/how-to-perform-crud-operations-using-angular-13
 - https://betterprogramming.pub/data-manipulation-using-rxjs-declarative-pattern-in-angular-f6ea635886eb
 - https://blog.angular.io/angular-v14-is-now-available-391a6db736af
+- https://blogs.halodoc.io/creating-animations-with-angular-animations/
+- https://medium.com/@tholaday777/angular-view-updating-using-observables-behavior-subject-and-event-emitters-acaf37500143
 
 ### React
 - https://blog.logrocket.com/react-pagination-scratch-hooks/

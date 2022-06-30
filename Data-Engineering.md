@@ -19,3 +19,10 @@
 ### GraphQL
 - https://www.apollographql.com/docs/
 - https://nexusjs.org/
+- https://blog.logrocket.com/build-graphql-app-node-js-typescript-graphql-request/#why-use-graphql-request-and-typescript
+
+### Graph Database
+- https://neo4j.com/
+
+### Tools
+- https://steampipe.io/

@@ -12,3 +12,5 @@
 - https://romain-kelifa.medium.com/after-one-year-of-rust-7cef608fef68
 - https://kerkour.com/rust-generics-traits
 - https://onesignal.com/blog/solving-memory-leaks-in-rust/
+- https://kerkour.com/web-application-with-rust-and-webassembly
+- 
