@@ -6,6 +6,13 @@
 - https://medium.com/codex/communication-inside-a-kubernetes-pod-why-do-we-need-multi-container-pods-3d8d0d64c2c9
 - https://medium.com/@raja.sk.saravanan/architect-your-microservices-in-serverless-with-right-design-pattern-60ebe674968
 - https://medium.com/@karenmarkosyan/how-to-manage-promises-into-dynamic-queue-with-vanilla-javascript-9d0d1f8d4df5
+- https://medium.com/frontend-canteen/simplify-your-object-with-state-pattern-in-javascript-8674ff46edb1
+- https://medium.com/@B1scuit/creating-a-worker-pool-in-go-21e62907f732
+- https://medium.com/generic-ui/the-new-approach-to-the-container-presenter-pattern-in-angular-dac60ca1b65e
+
+### Paradigms
+- https://github.com/readme/featured/functional-programming
+- https://github.com/readme/guides/functional-programming-basics
 
 ### Microservices
 - https://betterprogramming.pub/building-microservices-with-nameko-c2ddd203130b
@@ -14,3 +21,6 @@
 
 ### Agile
 - https://www.infoworld.com/article/3663508/software-engineering-estimates-are-garbage.html
+
+### Stacks
+- https://bootcamp.uxdesign.cc/popular-tech-stack-for-startups-in-2022-f3b53f50c18

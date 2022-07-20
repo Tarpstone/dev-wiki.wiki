@@ -13,4 +13,4 @@
 - https://kerkour.com/rust-generics-traits
 - https://onesignal.com/blog/solving-memory-leaks-in-rust/
 - https://kerkour.com/web-application-with-rust-and-webassembly
-- 
+- https://betterprogramming.pub/how-to-work-with-json-in-rust-35ddc964009e

@@ -12,14 +12,13 @@
 
 ### Art
 - https://medium.com/pixel-grimoire/how-to-start-making-pixel-art-2d1e31a5ceab
-- 
 
 ### Tools
 - [Tiled Map Editor](https://www.mapeditor.org/)
 - [Bit fonts](https://www.dafont.com/bitmap.php)
-
+- https://gamepad-tester.com/
 
 ### Games
 - https://github.blog/2022-05-31-top-games-source-code-from-gamedev-js-jam-2022/
 - http://sebastianmihai.com/warlocks-tower.html
-- 
+- https://arstechnica.com/gaming/2022/07/book-excerpt-anti-game-design-and-the-making-of-goldeneye-007/

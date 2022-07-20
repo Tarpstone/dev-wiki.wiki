@@ -10,6 +10,7 @@
 - https://stackoverflow.com/questions/48673906/collect-elements-by-class-name-and-then-click-each-one-puppeteer
 - https://blog.openreplay.com/understanding-the-template-element-in-html
 - https://betterprogramming.pub/lerna-is-officially-dead-long-live-monorepos-9853c80a7b0e
+- https://bun.sh/
 
 ### TypeScript
 - https://blog.logrocket.com/how-to-pass-typescript-function-parameter/
@@ -49,6 +50,8 @@
 - https://blog.angular.io/angular-v14-is-now-available-391a6db736af
 - https://blogs.halodoc.io/creating-animations-with-angular-animations/
 - https://medium.com/@tholaday777/angular-view-updating-using-observables-behavior-subject-and-event-emitters-acaf37500143
+- https://betterprogramming.pub/how-to-create-a-caching-service-for-angular-bfad6cbe82b0
+- https://wahabtaofeeqo.medium.com/open-graph-and-dynamic-meta-tag-settings-in-angular-b3e21fb8ac5f
 
 ### React
 - https://blog.logrocket.com/react-pagination-scratch-hooks/
