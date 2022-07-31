@@ -5,6 +5,8 @@
 - https://fly.io/blog/all-in-on-sqlite-litestream/
 - https://fauna.com/
 - https://www.prisma.io/
+- https://www.singlestore.com/
+- https://neon.tech/
 
 ### Pipelines
 - https://www.prefect.io/

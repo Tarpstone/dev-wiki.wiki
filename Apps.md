@@ -7,4 +7,7 @@
 
 ### Templates
 - https://www.reddit.com/r/nextjs/comments/w0m2hk/creating_a_nextjs_blog_template_if_anyone_is
-- 
+
+### Search
+- https://you.com/
+

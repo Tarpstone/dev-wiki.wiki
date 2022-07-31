@@ -3,6 +3,7 @@
 
 ### CSS
 - https://medium.com/@maz.islam1/some-useful-css-tips-tricks-i-learnt-while-creating-large-web-projects-85b2ee481021
+- https://www.freecodecamp.org/news/how-to-center-a-div-with-css-10-different-ways
 
 ### JavaScript
 - https://javascript.info/promise-chaining
@@ -59,6 +60,10 @@
 ### Charts
 - https://developers.google.com/chart
 
+### Web Assembly
+- https://www.fermyon.com/
+- https://www.wasm.builders/thomastaylor312/why-webassembly-belongs-outside-the-browser-331a
+
 ### Other Frameworks
 - https://alpinejs.dev/
 - https://htmx.org/
@@ -66,6 +71,7 @@
 - https://remix.run/
 - https://remix.run/blog/remix-stacks
 - https://www.solidjs.com/
+- https://dev.to/harshhhdev/fresh-the-next-gen-javascript-web-framework-b39
 
 ### Scraping
 - https://www.selenium.dev/selenium/docs/api/py/api.html

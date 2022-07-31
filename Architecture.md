@@ -18,9 +18,13 @@
 - https://betterprogramming.pub/building-microservices-with-nameko-c2ddd203130b
 - https://threedots.tech/post/serverless-cloud-run-firebase-modern-go-application/
 - https://thenewstack.io/4-best-practices-for-microservices-authorization/
+- https://betterprogramming.pub/rust-as-part-of-a-micro-service-architecture-25d600ecde0
+- https://semaphoreci.com/blog/test-microservices
 
 ### Agile
 - https://www.infoworld.com/article/3663508/software-engineering-estimates-are-garbage.html
 
 ### Stacks
 - https://bootcamp.uxdesign.cc/popular-tech-stack-for-startups-in-2022-f3b53f50c18
+- https://www.freecodecamp.org/news/how-to-build-a-fullstack-authentication-system-with-react-express-mongodb-heroku-and-netlify/amp/
+- https://betterprogramming.pub/how-to-orchestrate-microservices-with-docker-compose-5a972cbac8d5

@@ -11,3 +11,6 @@
 
 ### Typing
 - https://mypy.readthedocs.io/en/stable/existing_code.html
+
+### Tricks
+- https://levelup.gitconnected.com/python-unfolding-the-power-of-fold-bdfbdf14e63

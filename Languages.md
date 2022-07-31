@@ -14,3 +14,5 @@
 - https://onesignal.com/blog/solving-memory-leaks-in-rust/
 - https://kerkour.com/web-application-with-rust-and-webassembly
 - https://betterprogramming.pub/how-to-work-with-json-in-rust-35ddc964009e
+- https://www.forrestthewoods.com/blog/how-to-debug-rust-with-visual-studio-code/
+- https://www.infoworld.com/article/3664124/how-to-use-rust-with-python-and-python-with-rust.html

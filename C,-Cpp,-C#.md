@@ -2,6 +2,7 @@
 - https://auxiliaire.medium.com/how-to-write-anything-in-c-1d3f13512ed8
 - https://github.com/oz123/awesome-c
 - https://quick-lint-js.com/blog/bug-journey/
+- https://www.reddit.com/r/C_Programming/comments/ou27mb/where_can_i_find_the_source_code_of_c_language/
 
 ### C#
 - https://www.toptal.com/c-sharp/c-sharp-vs-c-plus-plus
@@ -12,4 +13,4 @@
 - https://hackaday.com/2022/06/14/linux-fu-up-your-gdb-game/
 
 ### Machine Language
-- https://godbolt.org/
+- [Compiler Explorer](https://godbolt.org/)
