@@ -33,6 +33,7 @@
 - https://www.figma.com/
 - https://github.blog/2022-06-14-accelerating-github-theme-creation-with-color-tooling/
 - https://primer.style/prism/
+- https://typogram.co/font-discovery/
 
 ### Angular
 - https://www.thisdot.co/blog/mapping-returned-http-data-with-rxjs

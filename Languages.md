@@ -16,3 +16,5 @@
 - https://betterprogramming.pub/how-to-work-with-json-in-rust-35ddc964009e
 - https://www.forrestthewoods.com/blog/how-to-debug-rust-with-visual-studio-code/
 - https://www.infoworld.com/article/3664124/how-to-use-rust-with-python-and-python-with-rust.html
+- https://www.jackos.io/rust-kernel/rust-for-linux.html#using-kernel-parameters
+- https://betterprogramming.pub/rust-for-the-fastest-serverless-experience-80530acdd4d4

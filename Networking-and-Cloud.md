@@ -22,3 +22,6 @@
 
 ### AWS
 - https://dev.to/aws-builders/aws-serverless-start-with-your-best-friends-3a6i
+
+### Alternatives
+- https://supabase.com/
