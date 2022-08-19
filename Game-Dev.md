@@ -13,6 +13,7 @@
 ### Art
 - https://medium.com/pixel-grimoire/how-to-start-making-pixel-art-2d1e31a5ceab
 - https://medium.com/geekculture/generating-a-procedural-solar-system-with-blenders-python-api-9754ece0cf03
+- https://betterprogramming.pub/how-to-create-infinite-worlds-in-your-games-using-procedural-generation-d4d4baecd3cb
 
 ### Tools
 - [Tiled Map Editor](https://www.mapeditor.org/)
@@ -24,3 +25,4 @@
 - http://sebastianmihai.com/warlocks-tower.html
 - https://arstechnica.com/gaming/2022/07/book-excerpt-anti-game-design-and-the-making-of-goldeneye-007/
 - https://caballerocoll.com/blog/bevy-rhythm-game/
+- https://newsletter-spinneret-sliver.util.repl.co/
