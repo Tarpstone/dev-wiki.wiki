@@ -26,3 +26,4 @@
 - https://arstechnica.com/gaming/2022/07/book-excerpt-anti-game-design-and-the-making-of-goldeneye-007/
 - https://caballerocoll.com/blog/bevy-rhythm-game/
 - https://newsletter-spinneret-sliver.util.repl.co/
+- https://caballerocoll.com/blog/bevy-rhythm-game/

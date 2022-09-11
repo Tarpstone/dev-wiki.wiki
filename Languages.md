@@ -18,3 +18,5 @@
 - https://www.infoworld.com/article/3664124/how-to-use-rust-with-python-and-python-with-rust.html
 - https://www.jackos.io/rust-kernel/rust-for-linux.html#using-kernel-parameters
 - https://betterprogramming.pub/rust-for-the-fastest-serverless-experience-80530acdd4d4
+- https://llogiq.github.io/2015/07/09/cow.html
+- https://dev.to/kgrech/7-ways-to-pass-a-string-between-rust-and-c-4ieb
