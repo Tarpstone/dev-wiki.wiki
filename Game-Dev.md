@@ -6,9 +6,15 @@
 - https://playcanvas.com/features
 - https://www.monogame.net/
 - https://gamedev.rs/
+- https://maikklein.github.io/unreal-rust-1/
+- https://medium.com/embarkstudios/homegrown-rendering-with-rust-1e39068e56a7
+- https://ajmmertens.medium.com/building-games-in-ecs-with-entity-relationships-657275ba2c6c
 
 ### Multiplayer
 - https://agones.dev/site/
+- https://technology.riotgames.com/news/peeking-valorants-netcode
+- https://technology.riotgames.com/news/leveling-networking-multi-game-future#:~:text=Riot%20Direct%20is%20basically%20a,for%20critical%20game%2Drunning%20processes.
+- https://technology.riotgames.com/news/engineering-esports-tech-powers-worlds
 
 ### Art
 - https://medium.com/pixel-grimoire/how-to-start-making-pixel-art-2d1e31a5ceab

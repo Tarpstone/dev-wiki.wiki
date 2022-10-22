@@ -20,3 +20,12 @@
 - https://betterprogramming.pub/rust-for-the-fastest-serverless-experience-80530acdd4d4
 - https://llogiq.github.io/2015/07/09/cow.html
 - https://dev.to/kgrech/7-ways-to-pass-a-string-between-rust-and-c-4ieb
+- https://pcwalton.github.io/_posts/2022-08-19-introducing-cxx-async.html
+- https://medium.com/pragmatic-programmers/fearless-concurrency-with-rust-683cef1acb6b
+
+To read:
+- https://litchipi.github.io/series/container_in_rust
+- https://rfdonnelly.github.io/posts/tauri-async-rust-process/
+- https://www.polymonster.co.uk/blog/maths-rs
+- https://www.jonashietala.se/blog/2022/08/29/rewriting_my_blog_in_rust_for_fun_and_profit/
+- http://argmin-rs.org/blog/version-v0-7-0/

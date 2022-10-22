@@ -15,6 +15,7 @@
 
 ### Network Programming
 - https://beej.us/guide/bgnet/html/
+- https://aws.amazon.com/blogs/architecture/internet-routing-and-traffic-engineering/
 
 ### Google Cloud
 - https://cloud.google.com/community/tutorials/deploy-react-nginx-cloud-run

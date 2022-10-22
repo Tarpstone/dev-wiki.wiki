@@ -14,3 +14,6 @@
 
 ### Tricks
 - https://levelup.gitconnected.com/python-unfolding-the-power-of-fold-bdfbdf14e63
+
+### Culture
+- https://levelup.gitconnected.com/python-is-destroying-the-planet-951e83f22748

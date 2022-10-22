@@ -9,6 +9,9 @@
 - https://medium.com/frontend-canteen/simplify-your-object-with-state-pattern-in-javascript-8674ff46edb1
 - https://medium.com/@B1scuit/creating-a-worker-pool-in-go-21e62907f732
 - https://medium.com/generic-ui/the-new-approach-to-the-container-presenter-pattern-in-angular-dac60ca1b65e
+- https://betterprogramming.pub/4-common-mistakes-in-event-driven-systems-9e70c06f79a9
+- https://medium.com/@rayepps/the-most-missed-sign-of-bad-software-design-integration-tests-56093d001fee
+- https://medium.com/@rayepps/the-abstract-compose-design-pattern-814756d8e06a
 
 ### Paradigms
 - https://github.com/readme/featured/functional-programming

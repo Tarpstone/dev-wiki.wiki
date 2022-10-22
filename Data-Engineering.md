@@ -29,3 +29,6 @@
 ### Tools
 - https://steampipe.io/
 - https://grid.is/
+
+### Visualization
+- https://blog.datawrapper.de/fonts-for-data-visualization/
