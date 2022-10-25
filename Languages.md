@@ -22,6 +22,8 @@
 - https://dev.to/kgrech/7-ways-to-pass-a-string-between-rust-and-c-4ieb
 - https://pcwalton.github.io/_posts/2022-08-19-introducing-cxx-async.html
 - https://medium.com/pragmatic-programmers/fearless-concurrency-with-rust-683cef1acb6b
+- https://github.com/vanjacosic/rust-ffi-to-c
+- https://betterprogramming.pub/producing-a-zoom-able-bifurcation-diagram-in-tauri-rust-d2867ff1387f
 
 To read:
 - https://litchipi.github.io/series/container_in_rust

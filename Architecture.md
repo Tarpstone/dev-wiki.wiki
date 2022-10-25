@@ -12,6 +12,7 @@
 - https://betterprogramming.pub/4-common-mistakes-in-event-driven-systems-9e70c06f79a9
 - https://medium.com/@rayepps/the-most-missed-sign-of-bad-software-design-integration-tests-56093d001fee
 - https://medium.com/@rayepps/the-abstract-compose-design-pattern-814756d8e06a
+- https://blog.chiselstrike.com/dear-application-developer-how-far-can-you-really-go-without-a-message-queue-d9e5385fab64
 
 ### Paradigms
 - https://github.com/readme/featured/functional-programming
