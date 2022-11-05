@@ -24,6 +24,7 @@
 - https://medium.com/pragmatic-programmers/fearless-concurrency-with-rust-683cef1acb6b
 - https://github.com/vanjacosic/rust-ffi-to-c
 - https://betterprogramming.pub/producing-a-zoom-able-bifurcation-diagram-in-tauri-rust-d2867ff1387f
+- https://medium.com/codex/7-useful-rust-library-you-should-use-in-your-next-project-e41665aef278
 
 To read:
 - https://litchipi.github.io/series/container_in_rust

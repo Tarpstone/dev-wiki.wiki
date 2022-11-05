@@ -3,6 +3,7 @@ For most of these categories I'm only using #1 - the rest are alternatives to co
 ### Writing
 1. Notion.so (just an overwhelming amount of features for many use cases)
 2. obsidian.md (cool graph-like connections between notes, fully local or cloud)
+   - https://medium.com/technology-hits/my-obsidian-setup-part-23-my-homepage-fe585e3335f9
 2a. mem.ai (cool graph-like connections between notes, not as good looking as obsidian)
 3. craft.do (close to Notion)
 4. Walling (walls as the primary method of organization)
@@ -26,3 +27,6 @@ For most of these categories I'm only using #1 - the rest are alternatives to co
 
 ### Email
 1. Spark
+
+### Other
+https://mynoise.net/
