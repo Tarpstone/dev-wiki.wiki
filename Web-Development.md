@@ -12,9 +12,12 @@
 - https://blog.openreplay.com/understanding-the-template-element-in-html
 - https://betterprogramming.pub/lerna-is-officially-dead-long-live-monorepos-9853c80a7b0e
 - https://bun.sh/
+- https://stackoverflow.com/questions/5020479/what-advantages-does-using-functionwindow-document-undefined-windo
+- http://peter.michaux.ca/articles/an-important-pair-of-parens
 
 ### TypeScript
 - https://blog.logrocket.com/how-to-pass-typescript-function-parameter/
+- https://tsh.io/blog/how-to-speed-up-your-typescript-project/
 
 ### Tools
 - [Page Speed](https://pagespeed.web.dev/)
@@ -23,6 +26,7 @@
 - [Security Headers](https://securityheaders.com/)
 - https://www.whoismyisp.org/
 - https://www.nslookup.io/
+- https://unminify.com/
 
 ### Architecture
 - https://www.raymondcamden.com/2021/06/30/using-pipedream-to-proxy-other-apis
@@ -54,6 +58,7 @@
 - https://medium.com/@tholaday777/angular-view-updating-using-observables-behavior-subject-and-event-emitters-acaf37500143
 - https://betterprogramming.pub/how-to-create-a-caching-service-for-angular-bfad6cbe82b0
 - https://wahabtaofeeqo.medium.com/open-graph-and-dynamic-meta-tag-settings-in-angular-b3e21fb8ac5f
+- https://wkrzywiec.medium.com/build-and-run-angular-application-in-a-docker-container-b65dbbc50be8
 
 ### React
 - https://blog.logrocket.com/react-pagination-scratch-hooks/
@@ -76,6 +81,7 @@
 
 ### Scraping
 - https://www.selenium.dev/selenium/docs/api/py/api.html
+- https://blog.cloudlayer.io/puppeteer-waituntil-options/
 
 ### Resources
 - https://javascript.plainenglish.io/17-killer-websites-for-web-developers-13e1e30345b8
