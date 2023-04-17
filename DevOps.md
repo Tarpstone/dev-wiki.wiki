@@ -23,6 +23,7 @@
 - https://github.blog/changelog/2022-05-03-github-actions-simplify-using-secrets-with-reusable-workflows/
 - https://medium.com/it-dead-inside/test-your-github-actions-locally-with-act-c3790834fc3a
 - https://www.integralist.co.uk/posts/github-actions/
+- https://github.com/readme/guides/github-issueops-philips
 
 ### Scripting
 - https://medium.com/capital-one-tech/bashing-the-bash-replacing-shell-scripts-with-python-d8d201bc0989
@@ -117,6 +118,7 @@
 - https://k3s.io/
 - https://medium.com/@texasdave2/troubleshoot-kubectl-connection-refused-6f5445a396ed
 - https://containersolutions.github.io/runbooks/posts/kubernetes/0-nodes-available-insufficient/
+- https://itnext.io/multi-tenancy-in-kubernetes-332ff88d55d8
 
 ### AWS
 - https://aws.amazon.com/builders-library/
@@ -126,6 +128,7 @@
 - https://www.serverless.com/
 - https://andreidascalu.medium.com/the-awfulness-of-aws-eks-d7700c1eccdc
 - https://serverfault.com/questions/395455/how-to-check-gpu-usages-on-aws-ec2-gpu-instance
+- https://towardsdatascience.com/manage-your-aws-eks-load-balancer-like-a-pro-7ca599e081ca
 
 ### Monitoring
 - https://sentry.io/for/angular/

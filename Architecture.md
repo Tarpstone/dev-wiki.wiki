@@ -13,6 +13,8 @@
 - https://medium.com/@rayepps/the-most-missed-sign-of-bad-software-design-integration-tests-56093d001fee
 - https://medium.com/@rayepps/the-abstract-compose-design-pattern-814756d8e06a
 - https://blog.chiselstrike.com/dear-application-developer-how-far-can-you-really-go-without-a-message-queue-d9e5385fab64
+- https://betterprogramming.pub/why-token-based-pagination-performs-better-than-offset-based-465e1139bb33
+- https://itnext.io/best-practices-of-react-container-presenter-pattern-only-pros-know-33f2095647fa
 
 ### Paradigms
 - https://github.com/readme/featured/functional-programming
@@ -32,3 +34,9 @@
 - https://bootcamp.uxdesign.cc/popular-tech-stack-for-startups-in-2022-f3b53f50c18
 - https://www.freecodecamp.org/news/how-to-build-a-fullstack-authentication-system-with-react-express-mongodb-heroku-and-netlify/amp/
 - https://betterprogramming.pub/how-to-orchestrate-microservices-with-docker-compose-5a972cbac8d5
+
+### Concurrency
+- https://radekvit.medium.com/making-concurrency-fearless-with-rust-for-c-developers-d5d8da50a452
+- https://medium.com/@adetaylor/fearless-concurrency-a-practical-win-ae59e613c7ab
+- https://lucumr.pocoo.org/2022/11/23/stack-tokens/
+- http://cliffle.com/blog/not-thread-safe/

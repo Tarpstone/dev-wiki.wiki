@@ -15,6 +15,7 @@
 - https://technology.riotgames.com/news/peeking-valorants-netcode
 - https://technology.riotgames.com/news/leveling-networking-multi-game-future#:~:text=Riot%20Direct%20is%20basically%20a,for%20critical%20game%2Drunning%20processes.
 - https://technology.riotgames.com/news/engineering-esports-tech-powers-worlds
+- https://buterajay.medium.com/game-server-in-150-lines-of-rust-ce1782199907
 
 ### Art
 - https://medium.com/pixel-grimoire/how-to-start-making-pixel-art-2d1e31a5ceab

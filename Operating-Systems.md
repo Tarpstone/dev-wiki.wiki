@@ -12,5 +12,6 @@ https://www.makeuseof.com/how-to-password-protect-files-folders-on-linux/
 
 ### Drivers
 - https://kernel.readthedocs.io/en/sphinx-samples/writing_usb_driver.html
+- https://gitlab.com/pci-driver/pci-driver
 
 https://askubuntu.com/questions/334994/which-one-is-better-using-or-to-execute-multiple-commands-in-one-line

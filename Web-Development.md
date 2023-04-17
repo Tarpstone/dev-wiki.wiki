@@ -27,6 +27,7 @@
 - https://www.whoismyisp.org/
 - https://www.nslookup.io/
 - https://unminify.com/
+- https://validator.w3.org/
 
 ### Architecture
 - https://www.raymondcamden.com/2021/06/30/using-pipedream-to-proxy-other-apis
@@ -69,6 +70,8 @@
 ### Web Assembly
 - https://www.fermyon.com/
 - https://www.wasm.builders/thomastaylor312/why-webassembly-belongs-outside-the-browser-331a
+- https://boyan.io/angular-wasm/3d-cube
+- https://www.tweag.io/blog/2022-11-24-wasm-threads-and-messages/
 
 ### Other Frameworks
 - https://alpinejs.dev/
@@ -82,6 +85,9 @@
 ### Scraping
 - https://www.selenium.dev/selenium/docs/api/py/api.html
 - https://blog.cloudlayer.io/puppeteer-waituntil-options/
+
+### Security and Certificates
+- https://betterprogramming.pub/fundamental-tls-certificate-commands-you-should-know-88ac321f5274
 
 ### Resources
 - https://javascript.plainenglish.io/17-killer-websites-for-web-developers-13e1e30345b8

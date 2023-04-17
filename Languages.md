@@ -25,6 +25,10 @@
 - https://github.com/vanjacosic/rust-ffi-to-c
 - https://betterprogramming.pub/producing-a-zoom-able-bifurcation-diagram-in-tauri-rust-d2867ff1387f
 - https://medium.com/codex/7-useful-rust-library-you-should-use-in-your-next-project-e41665aef278
+- https://tweedegolf.nl/nl/blog/74/using-c-libraries-in-your-rust-project
+- https://nickb.dev/blog/avoiding-allocations-in-rust-to-shrink-wasm-modules/
+- https://betterprogramming.pub/tauri-vs-electron-for-tray-apps-ed15974f35ce
+- https://matklad.github.io/2022/11/18/if-a-tree-falls-in-a-forest-does-it-overflow-the-stack.html
 
 To read:
 - https://litchipi.github.io/series/container_in_rust

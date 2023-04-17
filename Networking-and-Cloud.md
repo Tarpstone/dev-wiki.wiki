@@ -5,6 +5,7 @@
 - https://1.1.1.1
 - https://www.pcmag.com/how-to/how-and-why-to-change-your-dns-server
 - https://community.netgear.com/t5/Nighthawk-WiFi-Routers/IPv6-With-Verizon-FiOS/m-p/2232306
+- http://www.openvswitch.org/
 
 ### Email Tools
 - https://www.reddit.com/r/iCloud/comments/qhne67/icloud_emails_from_custom_domain_get_to_spam/
@@ -23,6 +24,7 @@
 
 ### AWS
 - https://dev.to/aws-builders/aws-serverless-start-with-your-best-friends-3a6i
+- https://betterprogramming.pub/rust-lambda-and-dynamodb-bea841d47cca
 
 ### Alternatives
 - https://supabase.com/
