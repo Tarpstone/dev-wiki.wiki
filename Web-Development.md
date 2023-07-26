@@ -63,6 +63,7 @@
 
 ### React
 - https://blog.logrocket.com/react-pagination-scratch-hooks/
+- https://steveholgado.com/nginx-for-nextjs/#dockerising-nextjs
 
 ### Charts
 - https://developers.google.com/chart

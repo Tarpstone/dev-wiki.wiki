@@ -28,6 +28,7 @@
 ### Scripting
 - https://medium.com/capital-one-tech/bashing-the-bash-replacing-shell-scripts-with-python-d8d201bc0989
 - https://cloudonaut.io/github-actions-vs-aws-codepipeline/
+- https://google.github.io/styleguide/shellguide.html
 
 ### IaC
 - https://www.terraform.io/
@@ -119,6 +120,8 @@
 - https://medium.com/@texasdave2/troubleshoot-kubectl-connection-refused-6f5445a396ed
 - https://containersolutions.github.io/runbooks/posts/kubernetes/0-nodes-available-insufficient/
 - https://itnext.io/multi-tenancy-in-kubernetes-332ff88d55d8
+- https://docs.tilt.dev/choosing_clusters.html
+- https://www.augmentedmind.de/2022/07/24/kubernetes-development-clusters/
 
 ### AWS
 - https://aws.amazon.com/builders-library/

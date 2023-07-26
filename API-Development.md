@@ -2,6 +2,7 @@
 - https://github.com/laurentS/slowapi
 - https://stackoverflow.com/questions/68605529/where-to-store-api-key-in-reactjs
 - https://www.socketlabs.com/blog/keeping-your-api-keys-secure-in-browser-applications/
+- https://blog.devgenius.io/permissions-access-control-in-web-apps-86bff4921038
 
 ### GraphQL
 - https://levelup.gitconnected.com/the-good-and-bad-of-1-year-of-graphql-2167ccd5f6a0
@@ -12,4 +13,3 @@
 
 ### Free APIs
 - https://medium.com/codex/5-awesome-api-for-your-projects-cc61c795ac39
-- 

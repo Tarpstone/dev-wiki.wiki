@@ -29,6 +29,10 @@
 - https://nickb.dev/blog/avoiding-allocations-in-rust-to-shrink-wasm-modules/
 - https://betterprogramming.pub/tauri-vs-electron-for-tray-apps-ed15974f35ce
 - https://matklad.github.io/2022/11/18/if-a-tree-falls-in-a-forest-does-it-overflow-the-stack.html
+- [How to learn Rust](https://gist.github.com/rylev/f76b8e9567a722f1b157a69a4f98f1c1)
+- http://cliffle.com/p/dangerust/1/
+- https://towardsdatascience.com/nine-rules-for-running-rust-on-the-web-and-on-embedded-94462ef249a2
+- https://ipthomas.com/blog/2023/07/n-times-faster-than-c-where-n-128/
 
 To read:
 - https://litchipi.github.io/series/container_in_rust

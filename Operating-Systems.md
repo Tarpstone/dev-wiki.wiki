@@ -9,6 +9,7 @@ https://itsfoss.com/umbrel-review/
 https://www.omgubuntu.co.uk/2022/07/i-used-breath-on-my-acer-chromebook-cp713/amp
 https://www.zdnet.com/google-amp/article/google-chromeos-flex-stable-release-breathes-new-life-to-enterprise-laptops/
 https://www.makeuseof.com/how-to-password-protect-files-folders-on-linux/
+https://levelup.gitconnected.com/where-should-you-actually-put-files-in-linux-b740f05b79f5
 
 ### Drivers
 - https://kernel.readthedocs.io/en/sphinx-samples/writing_usb_driver.html

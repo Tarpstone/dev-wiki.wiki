@@ -9,6 +9,7 @@
 - https://maikklein.github.io/unreal-rust-1/
 - https://medium.com/embarkstudios/homegrown-rendering-with-rust-1e39068e56a7
 - https://ajmmertens.medium.com/building-games-in-ecs-with-entity-relationships-657275ba2c6c
+- https://srodrigoroyo.com/game-development-in-rust-strategy-game-1/
 
 ### Multiplayer
 - https://agones.dev/site/
@@ -34,3 +35,4 @@
 - https://caballerocoll.com/blog/bevy-rhythm-game/
 - https://newsletter-spinneret-sliver.util.repl.co/
 - https://caballerocoll.com/blog/bevy-rhythm-game/
+- https://loglog.games/blog/nanovoid-devlog-1/
