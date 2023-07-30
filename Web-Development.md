@@ -4,6 +4,7 @@
 ### CSS
 - https://medium.com/@maz.islam1/some-useful-css-tips-tricks-i-learnt-while-creating-large-web-projects-85b2ee481021
 - https://www.freecodecamp.org/news/how-to-center-a-div-with-css-10-different-ways
+- https://developer.mozilla.org/en-US/blog/scroll-progress-animations-in-css/?utm_medium=email&utm_source=devnewsletter&utm_campaign=firefox-drumbeat&utm_content=julyhacksnewsletter-global
 
 ### JavaScript
 - https://javascript.info/promise-chaining
@@ -39,6 +40,7 @@
 - https://github.blog/2022-06-14-accelerating-github-theme-creation-with-color-tooling/
 - https://primer.style/prism/
 - https://typogram.co/font-discovery/
+- https://uxdesign.cc/solving-the-accessibility-palette-riddle-a816a7fb6168
 
 ### Angular
 - https://www.thisdot.co/blog/mapping-returned-http-data-with-rxjs
@@ -82,6 +84,7 @@
 - https://remix.run/blog/remix-stacks
 - https://www.solidjs.com/
 - https://dev.to/harshhhdev/fresh-the-next-gen-javascript-web-framework-b39
+- https://leptos.dev/
 
 ### Scraping
 - https://www.selenium.dev/selenium/docs/api/py/api.html
