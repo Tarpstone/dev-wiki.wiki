@@ -37,3 +37,4 @@
 - https://newsletter-spinneret-sliver.util.repl.co/
 - https://caballerocoll.com/blog/bevy-rhythm-game/
 - https://loglog.games/blog/nanovoid-devlog-1/
+- https://uxdesign.cc/board-game-ux-help-and-documentation-74335da5ce20

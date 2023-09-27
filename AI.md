@@ -30,6 +30,7 @@
 - https://blog.mithrilsecurity.io/introducing-bastionai/
 - https://github.com/readme/featured/nuclear-fusion-open-source
 - https://towardsdatascience.com/7-signs-youve-become-an-advanced-sklearn-user-without-even-realizing-it-3b7085c600f1
+- https://towardsdatascience.com/a-random-walk-on-the-rubiks-cube-684dd304bf3e
 
 ### Ethics
 - https://pair.withgoogle.com/guidebook/

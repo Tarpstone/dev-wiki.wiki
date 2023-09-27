@@ -13,6 +13,8 @@
 - https://mxtoolbox.com/emailhealth/tarpey.dev/
 - https://www.appmaildev.com/en/dkim
 - https://www.mail-tester.com/
+- https://www.dmarctester.com/
+- https://www.mailgenius.com/
 
 ### Network Programming
 - https://beej.us/guide/bgnet/html/

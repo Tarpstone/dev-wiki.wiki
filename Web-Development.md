@@ -5,6 +5,7 @@
 - https://medium.com/@maz.islam1/some-useful-css-tips-tricks-i-learnt-while-creating-large-web-projects-85b2ee481021
 - https://www.freecodecamp.org/news/how-to-center-a-div-with-css-10-different-ways
 - https://developer.mozilla.org/en-US/blog/scroll-progress-animations-in-css/?utm_medium=email&utm_source=devnewsletter&utm_campaign=firefox-drumbeat&utm_content=julyhacksnewsletter-global
+- https://javascript.plainenglish.io/10-modern-css-layouts-with-one-line-a059846c2140
 
 ### JavaScript
 - https://javascript.info/promise-chaining
@@ -15,6 +16,7 @@
 - https://bun.sh/
 - https://stackoverflow.com/questions/5020479/what-advantages-does-using-functionwindow-document-undefined-windo
 - http://peter.michaux.ca/articles/an-important-pair-of-parens
+- https://jsdoc.app/index.html
 
 ### TypeScript
 - https://blog.logrocket.com/how-to-pass-typescript-function-parameter/

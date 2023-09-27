@@ -35,6 +35,7 @@
 - https://ipthomas.com/blog/2023/07/n-times-faster-than-c-where-n-128/
 - https://blog.devgenius.io/i-saved-87-on-compute-costs-by-switching-languages-2443766ee8ef
 - https://medium.com/@govinda.attal/containerize-rust-service-and-pattern-to-support-unit-tests-a491d28118c0
+- https://tweedegolf.nl/en/blog/101/are-we-embedded-yet
 
 To read:
 - https://litchipi.github.io/series/container_in_rust
