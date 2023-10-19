@@ -79,6 +79,7 @@
 - https://www.docker.com/blog/file-sharing-with-docker-desktop/
 - https://docs.docker.com/develop/develop-images/dockerfile_best-practices/
 - https://devopsprodigy.com/blog/6-ways-to-build-docker-images-faster/
+- https://peterprototypes.com/blog/rust-dockerfile-boilerplate/
 
 ### CICD
 - https://pre-commit.com/

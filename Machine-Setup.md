@@ -92,6 +92,7 @@ TODO: categorize these
 - https://medium.com/@parttimeben/how-to-speed-up-mac-with-apple-sillicon-m1-chip-db1e6245c0ed
 - https://www.whatroute.net/cpusetter.html
 - https://stackoverflow.com/questions/17980759/xcode-select-active-developer-directory-error
+- https://github.com/zsh-users/zsh-syntax-highlighting/blob/master/INSTALL.md
 
 ### Linux
 - https://github.com/ciderapp/Cider
