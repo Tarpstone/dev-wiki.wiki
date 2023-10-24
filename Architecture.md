@@ -15,6 +15,7 @@
 - https://blog.chiselstrike.com/dear-application-developer-how-far-can-you-really-go-without-a-message-queue-d9e5385fab64
 - https://betterprogramming.pub/why-token-based-pagination-performs-better-than-offset-based-465e1139bb33
 - https://itnext.io/best-practices-of-react-container-presenter-pattern-only-pros-know-33f2095647fa
+- https://levelup.gitconnected.com/how-to-generate-unique-ids-in-distributed-systems-6-key-strategies-37a8ab3b367d
 
 ### Paradigms
 - https://github.com/readme/featured/functional-programming
@@ -26,6 +27,8 @@
 - https://thenewstack.io/4-best-practices-for-microservices-authorization/
 - https://betterprogramming.pub/rust-as-part-of-a-micro-service-architecture-25d600ecde0
 - https://semaphoreci.com/blog/test-microservices
+- https://betterprogramming.pub/so-you-want-to-write-an-slo-c63cad0b8776
+- https://interviewnoodle.com/doordashs-write-heavy-scalable-inventory-platform-system-design-61c1a5c71641
 
 ### Agile
 - https://www.infoworld.com/article/3663508/software-engineering-estimates-are-garbage.html

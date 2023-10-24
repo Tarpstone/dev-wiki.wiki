@@ -93,6 +93,7 @@ TODO: categorize these
 - https://www.whatroute.net/cpusetter.html
 - https://stackoverflow.com/questions/17980759/xcode-select-active-developer-directory-error
 - https://github.com/zsh-users/zsh-syntax-highlighting/blob/master/INSTALL.md
+- https://jless.io/
 
 ### Linux
 - https://github.com/ciderapp/Cider

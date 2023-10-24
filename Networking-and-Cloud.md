@@ -27,6 +27,8 @@
 ### AWS
 - https://dev.to/aws-builders/aws-serverless-start-with-your-best-friends-3a6i
 - https://betterprogramming.pub/rust-lambda-and-dynamodb-bea841d47cca
+- https://awstip.com/run-aws-on-your-laptop-introduction-to-localstack-7269c19dedae
+- https://aws.amazon.com/blogs/aws/new-elastic-network-interfaces-in-the-virtual-private-cloud/
 
 ### Alternatives
 - https://supabase.com/

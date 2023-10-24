@@ -36,6 +36,13 @@
 - https://blog.devgenius.io/i-saved-87-on-compute-costs-by-switching-languages-2443766ee8ef
 - https://medium.com/@govinda.attal/containerize-rust-service-and-pattern-to-support-unit-tests-a491d28118c0
 - https://tweedegolf.nl/en/blog/101/are-we-embedded-yet
+- https://blog.devgenius.io/implementing-a-network-traffic-analyzer-in-rust-50a772bb6564
+- https://without.boats/blog/why-async-rust/
+- https://wapl.es/announcing-ethercrab-the-rust-ethercat-controller/
+- https://ductile.systems/freight-part-1/
+
+## Zig
+- https://z-uo.medium.com/zig-python-easy-optimized-f64341625d04
 
 To read:
 - https://litchipi.github.io/series/container_in_rust
