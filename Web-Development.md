@@ -77,6 +77,10 @@
 - https://www.wasm.builders/thomastaylor312/why-webassembly-belongs-outside-the-browser-331a
 - https://boyan.io/angular-wasm/3d-cube
 - https://www.tweag.io/blog/2022-11-24-wasm-threads-and-messages/
+- https://medium.com/wasm/webassembly-on-the-server-side-c584f874b4a3
+- https://github.com/second-state/microservice-rust-mysql
+- https://blog.logrocket.com/rust-microservices-server-side-webassembly/
+- https://github.com/WasmEdge/WasmEdge
 
 ### Other Frameworks
 - https://alpinejs.dev/

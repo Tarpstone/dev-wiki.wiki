@@ -80,6 +80,7 @@
 - https://docs.docker.com/develop/develop-images/dockerfile_best-practices/
 - https://devopsprodigy.com/blog/6-ways-to-build-docker-images-faster/
 - https://peterprototypes.com/blog/rust-dockerfile-boilerplate/
+- https://towardsdatascience.com/securing-your-containerised-models-and-workloads-3bff4d90a07b
 
 ### CICD
 - https://pre-commit.com/
@@ -123,6 +124,7 @@
 - https://itnext.io/multi-tenancy-in-kubernetes-332ff88d55d8
 - https://docs.tilt.dev/choosing_clusters.html
 - https://www.augmentedmind.de/2022/07/24/kubernetes-development-clusters/
+- https://netflixtechblog.com/kubernetes-and-kernel-panics-ed620b9c6225
 
 ### AWS
 - https://aws.amazon.com/builders-library/

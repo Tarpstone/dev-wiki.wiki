@@ -40,6 +40,8 @@
 - https://without.boats/blog/why-async-rust/
 - https://wapl.es/announcing-ethercrab-the-rust-ethercat-controller/
 - https://ductile.systems/freight-part-1/
+- https://willcrichton.net/notes/k-corrset/
+- https://worldwithouteng.com/articles/make-your-rust-code-unit-testable-with-dependency-inversion/
 
 ## Zig
 - https://z-uo.medium.com/zig-python-easy-optimized-f64341625d04
