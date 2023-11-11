@@ -35,3 +35,4 @@
 ### Ethics
 - https://pair.withgoogle.com/guidebook/
 - https://waitbutwhy.com/2015/01/artificial-intelligence-revolution-1.html
+- https://towardsdatascience.com/how-nightshade-works-b1ae14ae76c3

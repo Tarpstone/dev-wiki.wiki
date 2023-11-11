@@ -26,6 +26,8 @@ Writing this for the public, but also for future me the next time I buy a new ma
   - IBM Plex: `font-ibm-plex-mono`
   - Noto: `font-noto-sans`
   - Space Mono: `font-space-mono-nerd-font`
+  - [Geist Mono](https://github.com/vercel/geist-font/releases/tag/1.0.1)
+  - [Jetbrains Mono](https://www.jetbrains.com/lp/mono/)
 - https://starship.rs/
 - https://github.com/cantino/mcfly
 - https://github.com/Peltoche/lsd

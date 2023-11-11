@@ -42,6 +42,8 @@
 - https://ductile.systems/freight-part-1/
 - https://willcrichton.net/notes/k-corrset/
 - https://worldwithouteng.com/articles/make-your-rust-code-unit-testable-with-dependency-inversion/
+- https://udoprog.github.io/rust/2023-10-28/stop-worrying.html
+- https://medium.com/coderhack-com/rust-concurrency-with-the-sync-and-send-traits-720b2eead6d1
 
 ## Zig
 - https://z-uo.medium.com/zig-python-easy-optimized-f64341625d04

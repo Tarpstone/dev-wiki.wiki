@@ -34,3 +34,6 @@
 
 ### Visualization
 - https://blog.datawrapper.de/fonts-for-data-visualization/
+
+### Protocols
+- https://medium.com/data-science-community-srm/json-is-incredibly-slow-heres-what-s-faster-ca35d5aaf9e8
