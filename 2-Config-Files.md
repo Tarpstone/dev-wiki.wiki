@@ -1,6 +1,10 @@
 ## Brewfile to get a new mac going
 
-If you have a setup you like, you can create your own `Brewfile` using `brew bundle dump`.
+If you have a setup you like already, you can create your own `Brewfile` like this one using `brew bundle dump`. To install from it, `brew bundle install --file=./path/to/my/Brewfile`.
+
+You can even add `vscode` extensions!
+
+More great tips [here](https://gist.github.com/ChristopherA/a579274536aab36ea9966f301ff14f3f).
 
 ```bash
 tap "cantino/mcfly"
@@ -31,6 +35,27 @@ cask "font-monaspace"
 cask "font-noto-sans"
 cask "font-space-mono-nerd-font"
 cask "stats"
+# general vscode tools
+vscode "aaron-bond.better-comments"
+vscode "mikestead.dotenv"
+vscode "bierner.github-markdown-preview"
+vscode "oderwat.indent-rainbow"
+vscode "VisualStudioExptTeam.intellicode-api-usage-examples"
+vscode "ms-vsliveshare.vsliveshare"
+vscode "yzhang.markdown-all-in-one"
+vscode "mechatroner.rainbow-csv"
+vscode "richie5um2.vscode-sort-json"
+vscode "redhat.vscode-xml"
+vscode "DotJoshJohnson.xml"
+# icons and themes
+vscode "vscode-icons-team.vscode-icons"
+vscode "PKief.material-icon-theme"
+vscode "dracula-theme.theme-dracula"
+vscode "tinaciousdesign.theme-tinaciousdesign"
+vscode "fabiospampinato.vscode-monokai-night"
+vscode "johnpapa.winteriscoming"
+# python
+vscode "charliermarsh.ruff"
 ```
 
 ## Useful for ~/.zshrc
