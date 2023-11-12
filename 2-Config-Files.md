@@ -90,6 +90,10 @@ alias grep=rg
 # https://github.com/dalance/procs
 alias ps=procs
 
+# https://github.com/zsh-users/zsh-syntax-highlighting
+# @@@@@ NOTE: might need to be at end of this file
+source /opt/homebrew/share/zsh-syntax-highlighting/zsh-syntax-highlighting.zsh
+
 ######################
 ### language tools ###
 ######################
