@@ -1,3 +1,38 @@
+## Brewfile to get a new mac going
+
+If you have a setup you like, you can create your own `Brewfile` using `brew bundle dump`.
+
+```bash
+tap "cantino/mcfly"
+tap "homebrew/bundle"
+tap "homebrew/cask-fonts"
+brew "bat"
+brew "duf"
+brew "git"
+brew "gping"
+brew "jless"
+brew "lolcat"
+brew "lsd"
+brew "mcfly"
+brew "micro"
+brew "neofetch"
+brew "procs"
+brew "ripgrep"
+brew "starship"
+brew "telnet"
+brew "wget"
+brew "zsh-syntax-highlighting"
+cask "dbeaver-community"
+cask "font-blex-mono-nerd-font"
+cask "font-hack-nerd-font"
+cask "font-ibm-plex-mono"
+cask "font-meslo-lg-nerd-font"
+cask "font-monaspace"
+cask "font-noto-sans"
+cask "font-space-mono-nerd-font"
+cask "stats"
+```
+
 ## Useful for ~/.zshrc
 
 ```bash
