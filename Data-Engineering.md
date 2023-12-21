@@ -34,6 +34,7 @@
 
 ### Visualization
 - https://blog.datawrapper.de/fonts-for-data-visualization/
+- https://towardsdatascience.com/radial-treemaps-extending-treemaps-to-circular-mappings-7b47785191da
 
 ### Protocols
 - https://medium.com/data-science-community-srm/json-is-incredibly-slow-heres-what-s-faster-ca35d5aaf9e8

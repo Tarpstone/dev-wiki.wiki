@@ -44,6 +44,9 @@
 - https://worldwithouteng.com/articles/make-your-rust-code-unit-testable-with-dependency-inversion/
 - https://udoprog.github.io/rust/2023-10-28/stop-worrying.html
 - https://medium.com/coderhack-com/rust-concurrency-with-the-sync-and-send-traits-720b2eead6d1
+- https://medium.com/@jankammerath/eco-friendly-fast-lane-go-rust-swift-are-leaving-php-node-js-and-python-in-the-dust-6840f0077e4a
+- https://serokell.medium.com/top-rust-libraries-eaca032a7b72
+- https://www.qovery.com/blog/common-mistakes-with-rust-async
 
 ## Zig
 - https://z-uo.medium.com/zig-python-easy-optimized-f64341625d04

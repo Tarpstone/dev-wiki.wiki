@@ -32,6 +32,10 @@
 - https://towardsdatascience.com/7-signs-youve-become-an-advanced-sklearn-user-without-even-realizing-it-3b7085c600f1
 - https://towardsdatascience.com/a-random-walk-on-the-rubiks-cube-684dd304bf3e
 
+## Neural Nets
+- https://levelup.gitconnected.com/ai-is-breaking-past-human-discoveries-4818059affec
+- https://towardsdatascience.com/a-requiem-for-the-transformer-297e6f14e189
+
 ### Ethics
 - https://pair.withgoogle.com/guidebook/
 - https://waitbutwhy.com/2015/01/artificial-intelligence-revolution-1.html

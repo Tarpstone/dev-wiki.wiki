@@ -17,6 +17,7 @@
 - https://itnext.io/best-practices-of-react-container-presenter-pattern-only-pros-know-33f2095647fa
 - https://levelup.gitconnected.com/how-to-generate-unique-ids-in-distributed-systems-6-key-strategies-37a8ab3b367d
 - https://lab.scub.net/architecture-anti-patterns-the-dark-side-of-the-architect-d9265b52d997
+- https://levelup.gitconnected.com/engineering-for-evolution-techniques-to-future-proof-your-code-d1822a115132
 
 ### Paradigms
 - https://github.com/readme/featured/functional-programming

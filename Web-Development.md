@@ -81,6 +81,7 @@
 - https://github.com/second-state/microservice-rust-mysql
 - https://blog.logrocket.com/rust-microservices-server-side-webassembly/
 - https://github.com/WasmEdge/WasmEdge
+- https://webcontainers.io/
 
 ### Other Frameworks
 - https://alpinejs.dev/
