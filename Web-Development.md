@@ -6,6 +6,7 @@
 - https://www.freecodecamp.org/news/how-to-center-a-div-with-css-10-different-ways
 - https://developer.mozilla.org/en-US/blog/scroll-progress-animations-in-css/?utm_medium=email&utm_source=devnewsletter&utm_campaign=firefox-drumbeat&utm_content=julyhacksnewsletter-global
 - https://javascript.plainenglish.io/10-modern-css-layouts-with-one-line-a059846c2140
+- https://levelup.gitconnected.com/css-at-rules-that-every-web-developer-should-know-c63d59209a59
 
 ### JavaScript
 - https://javascript.info/promise-chaining
@@ -43,6 +44,7 @@
 - https://primer.style/prism/
 - https://typogram.co/font-discovery/
 - https://uxdesign.cc/solving-the-accessibility-palette-riddle-a816a7fb6168
+- https://uxdesign.cc/climate-influenced-ux-how-tech-needs-to-evolve-61877a70ea97
 
 ### Angular
 - https://www.thisdot.co/blog/mapping-returned-http-data-with-rxjs

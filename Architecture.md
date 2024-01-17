@@ -18,6 +18,7 @@
 - https://levelup.gitconnected.com/how-to-generate-unique-ids-in-distributed-systems-6-key-strategies-37a8ab3b367d
 - https://lab.scub.net/architecture-anti-patterns-the-dark-side-of-the-architect-d9265b52d997
 - https://levelup.gitconnected.com/engineering-for-evolution-techniques-to-future-proof-your-code-d1822a115132
+- https://medium.com/@nidhey29/how-did-paypal-handle-a-billion-daily-transactions-with-eight-virtual-machines-76b09ce5455c
 
 ### Paradigms
 - https://github.com/readme/featured/functional-programming
@@ -31,6 +32,7 @@
 - https://semaphoreci.com/blog/test-microservices
 - https://betterprogramming.pub/so-you-want-to-write-an-slo-c63cad0b8776
 - https://interviewnoodle.com/doordashs-write-heavy-scalable-inventory-platform-system-design-61c1a5c71641
+- https://medium.com/codex/microservices-prioritize-operational-complexity-over-template-projects-0ffdc9487b61
 
 ### Agile
 - https://www.infoworld.com/article/3663508/software-engineering-estimates-are-garbage.html
@@ -45,3 +47,6 @@
 - https://medium.com/@adetaylor/fearless-concurrency-a-practical-win-ae59e613c7ab
 - https://lucumr.pocoo.org/2022/11/23/stack-tokens/
 - http://cliffle.com/blog/not-thread-safe/
+
+### Data
+- https://lab.scub.net/architecture-patterns-sharding-09f759150d3d
