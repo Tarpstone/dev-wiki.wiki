@@ -114,14 +114,27 @@ export BUN_INSTALL="$HOME/.bun"
 export PATH="$BUN_INSTALL/bin:$PATH"
 ```
 
-## Useful for ~/.config/kitty/kitty.conf
+## Useful for ~/.config/alacritty/alacritty.toml
 ```bash
 # my go-to
-font_family        IBM Plex Mono
-font_size          16
-cursor_shape       block
-shell_integration  no-cursor
-editor             nano
+[font]
+size = 16
+
+[font.bold]
+family = "BlexMono Nerd Font Mono"
+style = "Bold"
+
+[font.bold_italic]
+family = "BlexMono Nerd Font Mono"
+style = "Bold Italic"
+
+[font.italic]
+family = "BlexMono Nerd Font Mono"
+style = "Italic"
+
+[font.normal]
+family = "BlexMono Nerd Font Mono"
+style = "Regular"
 ```
 
 ## Useful for VSCode settings.json
